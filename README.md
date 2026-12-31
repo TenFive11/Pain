@@ -35,6 +35,8 @@ It provides mathematical proofs establishing self-model existence via the Banach
 
 The PayPal pay link above is the way to buy. Buyers must enter their legal company name at checkout. Checkout accepts PayPal, Venmo, Apple Pay, and debit or credit cards. Prices may rise with demand; the price at checkout applies.
 
+At checkout, select Pain under Repo.
+
 For Tier A OEM ($150,000 USD), yearly maintenance fees and yearly revenue royalties, a PayPal invoice is issued automatically by **Triple Dog Dare LLC DBA thunk inc.** Licensing and payment are fully automated, with no negotiation and no calls.
 
 Questions: joshua.endsley.klein@gmail.com (replies not guaranteed)
