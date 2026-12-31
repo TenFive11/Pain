@@ -1,0 +1,19 @@
+# Master IP & Unified License Policy — v3 (Pain)
+
+**Effective:** December 30, 2026
+**Sole IP Owner:** Joshua Endsley Klein (ORCID `0009-0005-3361-6930`)
+**Commercial Licensor:** Triple Dog Dare LLC (EIN 41-4980815) DBA Thunk
+
+## Master Rule (Plain English)
+
+1. **Ownership:** Joshua Endsley Klein owns 100% of this IP for life and holds the living benefit for life.
+2. **Succession:** Upon deactivation of Joshua Endsley Klein, 100% of IP and commercial licensing rights flow to `15-18-11`, and 100% of creative content legacy income streams flow to `6-18`.
+3. **Beneficiary Autonomy:** Upon transfer, `15-18-11` and `6-18` hold full, unconditional discretion to hold, license, sell, transfer, donate, or discontinue their respective inheritances, with no post-transfer restrictions.
+4. **Build Freely, Have Fun (Non-Commercial):** Research, study, experimentation, and personal non-commercial projects are **free ($0)** with attribution under **PolyForm-Noncommercial-1.0.0** (code) and **CC-BY-NC-SA-4.0** (text, manuscripts, and media).
+5. **Make Money, You Pay (Commercial):** Any commercial, business, enterprise, revenue-generating, or OEM use requires a **paid commercial license** payable to **Triple Dog Dare LLC DBA Thunk** (`thunk23@gmail.com` / commercial invoice) under the firm pricing schedule in `COMMERCIAL-LICENSE.md` (hard no-discounting clause).
+
+## Contact & Canonical Links
+
+- **Licensing & Author Contact:** `joshua.endsley.klein@gmail.com`
+- **Publications:** [joshuaendsleyklein.substack.com](https://joshuaendsleyklein.substack.com)
+- **ORCID:** [0009-0005-3361-6930](https://orcid.org/0009-0005-3361-6930)
