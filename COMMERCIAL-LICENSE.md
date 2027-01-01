@@ -32,13 +32,15 @@
 
 ## 4. How to License & Pay
 
-**[Buy a license](https://www.paypal.com/ncp/payment/PLB-KWHULCLKKVC5)** — **Commercial: $35,000 USD** / **Enterprise: $100,000 USD**.
+**[Buy Commercial: $35,000 USD](https://www.paypal.com/ncp/payment/PLB-F5ULNG8X68HZ)** · **[Buy Enterprise: $100,000 USD](https://www.paypal.com/ncp/payment/PLB-57CF2BD4NFN6)**.
 
-The PayPal pay link above is the way to buy. Buyers must enter their legal company name at checkout. Checkout accepts PayPal, Venmo, Apple Pay, and debit or credit cards. Prices may rise with demand; the price at checkout applies.
+The PayPal pay links above are the way to buy. Buyers must enter their legal company name at checkout. Checkout accepts PayPal, Venmo, Apple Pay, and debit or credit cards. Prices may rise with demand; the price at checkout applies.
 
-At checkout, select Pain under Repo.
+At checkout, enter your legal company name and name the repository (Pain) in the memo.
 
-For Tier A OEM ($150,000 USD), yearly maintenance fees and yearly revenue royalties, a PayPal invoice is issued automatically by **Triple Dog Dare LLC DBA thunk inc.** Licensing and payment are fully automated, with no negotiation and no calls.
+For Tier A OEM ($150,000 USD), yearly maintenance fees and yearly revenue royalties, a PayPal invoice is issued automatically by **Triple Dog Dare LLC DBA Thunk.** Licensing and payment are fully automated, with no negotiation and no calls.
+
+**Enterprise Annual Maintenance ($20,000 USD / year):** [Pay Enterprise maintenance](https://www.paypal.com/ncp/payment/PLB-2V3ZFP88897E). **Commercial Annual Maintenance ($8,000 USD / year):** contact [joshua.endsley.klein@gmail.com](mailto:joshua.endsley.klein@gmail.com). Yearly revenue royalties are invoiced by PayPal.
 
 Questions: joshua.endsley.klein@gmail.com (replies not guaranteed)
 

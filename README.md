@@ -31,13 +31,15 @@ It provides mathematical proofs establishing self-model existence via the Banach
   - **Gross-% Royalties:** In addition to the license fee and any annual maintenance or OEM maintenance fee, every commercial licensee (Commercial, Enterprise, and OEM / Redistribution) shall pay Triple Dog Dare LLC DBA Thunk a royalty of 3% of gross revenue derived from the licensed work if the licensee's total annual revenue is under $1,000,000 USD, or 5% if the licensee's total annual revenue is $1,000,000 USD or more. Royalties are invoiced yearly by the Licensor. The Licensee must keep accurate records and report its derived revenue to the Licensor annually, and the Licensor may audit these records once a year on reasonable notice. Research and non-commercial use remain free ($0).
   - **Discounting:** None — **Hard No-Discounting Clause** applies.
 
-**[Buy a license](https://www.paypal.com/ncp/payment/PLB-KWHULCLKKVC5)** — **Commercial: $35,000 USD** / **Enterprise: $100,000 USD**.
+**[Buy Commercial: $35,000 USD](https://www.paypal.com/ncp/payment/PLB-F5ULNG8X68HZ)** · **[Buy Enterprise: $100,000 USD](https://www.paypal.com/ncp/payment/PLB-57CF2BD4NFN6)**.
 
-The PayPal pay link above is the way to buy. Buyers must enter their legal company name at checkout. Checkout accepts PayPal, Venmo, Apple Pay, and debit or credit cards. Prices may rise with demand; the price at checkout applies.
+The PayPal pay links above are the way to buy. Buyers must enter their legal company name at checkout. Checkout accepts PayPal, Venmo, Apple Pay, and debit or credit cards. Prices may rise with demand; the price at checkout applies.
 
-At checkout, select Pain under Repo.
+At checkout, enter your legal company name and name the repository (Pain) in the memo.
 
-For Tier A OEM ($150,000 USD), yearly maintenance fees and yearly revenue royalties, a PayPal invoice is issued automatically by **Triple Dog Dare LLC DBA thunk inc.** Licensing and payment are fully automated, with no negotiation and no calls.
+For Tier A OEM ($150,000 USD), yearly maintenance fees and yearly revenue royalties, a PayPal invoice is issued automatically by **Triple Dog Dare LLC DBA Thunk.** Licensing and payment are fully automated, with no negotiation and no calls.
+
+**Enterprise Annual Maintenance ($20,000 USD / year):** [Pay Enterprise maintenance](https://www.paypal.com/ncp/payment/PLB-2V3ZFP88897E). **Commercial Annual Maintenance ($8,000 USD / year):** contact [joshua.endsley.klein@gmail.com](mailto:joshua.endsley.klein@gmail.com). Yearly revenue royalties are invoiced by PayPal.
 
 Questions: joshua.endsley.klein@gmail.com (replies not guaranteed)
 
