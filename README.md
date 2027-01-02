@@ -45,13 +45,13 @@ The PayPal pay links above are the way to buy. Buyers must enter their legal com
 
 At checkout, enter your legal company name and name the repository (Pain) in the memo.
 
-For [Tier A OEM, $150,000 USD](https://thunk-novelty.pages.dev/license?invoice=a-oem#invoice-request), **Triple Dog Dare LLC DBA Thunk** issues a PayPal invoice manually after receiving an invoice request through the linked license page. Requesting an invoice does not charge you. Annual maintenance can be purchased through the [maintenance options](https://thunk-novelty.pages.dev/license), or requested by emailing joshua.endsley.klein@gmail.com for a manual invoice. Yearly revenue royalties are invoiced manually by **Triple Dog Dare LLC DBA Thunk**.
+For [Tier A OEM, $150,000 USD](https://thunk-novelty.pages.dev/license?invoice=a-oem#invoice-request), **Triple Dog Dare LLC DBA Thunk** issues a PayPal invoice manually after receiving an invoice request through the linked license page. Requesting an invoice does not charge you. Annual maintenance can be purchased through the [maintenance options](https://thunk-novelty.pages.dev/license), or requested through the [license and invoice request form](https://thunk-novelty.pages.dev/license?invoice=contact#invoice-request) (backup: [AWS form](https://jnq5pwrp6gklfzuksr5xdusnty0eayfa.lambda-url.us-east-1.on.aws/)) for a manual invoice. Yearly revenue royalties are invoiced manually by **Triple Dog Dare LLC DBA Thunk**.
 
 Backup invoice request form (available if the main form is unavailable): [https://jnq5pwrp6gklfzuksr5xdusnty0eayfa.lambda-url.us-east-1.on.aws](https://jnq5pwrp6gklfzuksr5xdusnty0eayfa.lambda-url.us-east-1.on.aws/). Invoices are issued manually on request by **Triple Dog Dare LLC DBA Thunk**.
 
-**Enterprise Annual Maintenance ($20,000 USD / year):** [Pay Enterprise maintenance](https://www.paypal.com/ncp/payment/PLB-2V3ZFP88897E). **Commercial Annual Maintenance ($8,000 USD / year):** contact [joshua.endsley.klein@gmail.com](mailto:joshua.endsley.klein@gmail.com). Yearly revenue royalties are invoiced by PayPal.
+**Enterprise Annual Maintenance ($20,000 USD / year):** [Pay Enterprise maintenance](https://www.paypal.com/ncp/payment/PLB-2V3ZFP88897E). **Commercial Annual Maintenance ($8,000 USD / year):** purchase through [this payment link](https://www.paypal.com/ncp/payment/PLB-2UY4HA8P5WE9), or request a manual invoice through the [license and invoice request form](https://thunk-novelty.pages.dev/license?invoice=contact#invoice-request) (backup: [AWS form](https://jnq5pwrp6gklfzuksr5xdusnty0eayfa.lambda-url.us-east-1.on.aws/)). Yearly revenue royalties are invoiced by PayPal.
 
-Questions: joshua.endsley.klein@gmail.com (replies not guaranteed)
+Questions: **Triple Dog Dare LLC DBA Thunk** — [license and invoice request form](https://thunk-novelty.pages.dev/license?invoice=contact#invoice-request) (backup: [AWS form](https://jnq5pwrp6gklfzuksr5xdusnty0eayfa.lambda-url.us-east-1.on.aws/)).
 
 All commercial license fees, maintenance payments, and revenue royalties are payable to **Triple Dog Dare LLC DBA Thunk**. See `COMMERCIAL-LICENSE.md` for full terms.
 

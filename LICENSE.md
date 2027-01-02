@@ -20,11 +20,11 @@ The PayPal pay links above are the way to buy. Buyers must enter their legal com
 
 At checkout, enter your legal company name and name the repository (Pain) in the memo.
 
-For Tier A OEM ($150,000 USD), yearly maintenance fees and yearly revenue royalties, a PayPal invoice is issued automatically by **Triple Dog Dare LLC DBA Thunk.** Licensing and payment are fully automated, with no negotiation and no calls.
+For Tier A OEM ($150,000 USD), yearly maintenance fees and yearly revenue royalties, **Triple Dog Dare LLC DBA Thunk** issues a PayPal invoice manually, on request. Send your request through the [license and invoice request form](https://thunk-novelty.pages.dev/license#invoice-request) (backup: [AWS form](https://jnq5pwrp6gklfzuksr5xdusnty0eayfa.lambda-url.us-east-1.on.aws/)). Requesting an invoice does not charge you.
 
-**Enterprise Annual Maintenance ($20,000 USD / year):** [Pay Enterprise maintenance](https://www.paypal.com/ncp/payment/PLB-2V3ZFP88897E). **Commercial Annual Maintenance ($8,000 USD / year):** contact [joshua.endsley.klein@gmail.com](mailto:joshua.endsley.klein@gmail.com). Yearly revenue royalties are invoiced by PayPal.
+**Enterprise Annual Maintenance ($20,000 USD / year):** [Pay Enterprise maintenance](https://www.paypal.com/ncp/payment/PLB-2V3ZFP88897E). **Commercial Annual Maintenance ($8,000 USD / year):** purchase through [this payment link](https://www.paypal.com/ncp/payment/PLB-2UY4HA8P5WE9), or request a manual invoice through the [license and invoice request form](https://thunk-novelty.pages.dev/license?invoice=contact#invoice-request) (backup: [AWS form](https://jnq5pwrp6gklfzuksr5xdusnty0eayfa.lambda-url.us-east-1.on.aws/)). Yearly revenue royalties are invoiced by PayPal.
 
-Questions: joshua.endsley.klein@gmail.com (replies not guaranteed)
+Questions: **Triple Dog Dare LLC DBA Thunk** — [license and invoice request form](https://thunk-novelty.pages.dev/license?invoice=contact#invoice-request) (backup: [AWS form](https://jnq5pwrp6gklfzuksr5xdusnty0eayfa.lambda-url.us-east-1.on.aws/)).
 
 - **Publications:** [joshuaendsleyklein.substack.com](https://joshuaendsleyklein.substack.com)
 - **ORCID:** [0009-0005-3361-6930](https://orcid.org/0009-0005-3361-6930)
